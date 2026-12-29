@@ -1,0 +1,16 @@
+{
+  "best_model": "Logistic Regression (balanced)",
+  "one_customer": {
+    "Age": 45,
+    "Tenure": 12,
+    "MonthlyCharges": 89.5,
+    "TotalCharges": 1074.0,
+    "Gender": "Female",
+    "ContractType": "Month-to-month",
+    "TechSupport": "No",
+    "InternetService": "Fiber optic",
+    "ChurnProbability": 0.5653,
+    "Prediction": "Will cancel",
+    "Risk": "High"
+  }
+}

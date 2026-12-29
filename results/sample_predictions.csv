@@ -1,0 +1,7 @@
+CustomerID,Age,Tenure,MonthlyCharges,TotalCharges,Gender,ContractType,TechSupport,InternetService,ChurnProbability,Prediction,Risk
+101,45,12,89.5,1074.0,Female,Month-to-month,No,Fiber optic,0.5653,Will cancel,High
+102,67,64,30.1,2933.9,Female,Two year,No,DSL,0.4477,Will stay,Medium
+103,29,3,115.0,345.0,Male,Month-to-month,No,Fiber optic,0.5952,Will cancel,High
+104,52,48,55.0,2640.0,Male,One year,Yes,DSL,0.4554,Will stay,Medium
+105,34,6,95.0,570.0,Female,Month-to-month,No,Fiber optic,0.5808,Will cancel,High
+106,61,70,40.0,2800.0,Male,Two year,Yes,No,0.5259,Will cancel,High
